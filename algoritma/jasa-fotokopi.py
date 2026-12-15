@@ -1,5 +1,9 @@
+import datetime
+import random
+now = datetime.datetime.now()
+
 print('\n+--------------------+-------------+--------------------+')
-print('|                    |FOTOC0PY ZANS|                    |')
+print(f"| {now.strftime('%d-%m-%Y')}         |FOTOC0PY ZANS|           {now.strftime('%H:%M:%S')} |")
 print('+--------------------+-------------+--------------------+')
 print('| DAFTAR     :')
 # Harga Fotocopy
@@ -49,10 +53,10 @@ hasil_diskon_belanja = f"{akhir:,.0f}".replace(",", ".")
 hasil_diskon_belanja_gabungan = f"{diskon_gabungan:,.0f}".replace(",", ".")
 
 # =================================================================================== #
-print('| Total Fotokopi Hitam Putih', f"Rp. {hasil_pendapatan_fotokopi}")
-print('| Total Pencetakan Dokumen Berwarna', f"Rp. {hasil_pendapatan_dokumen}")
-print('| Total Penjlidan Dokumen', f"Rp. {hasil_pendapatan_jilid}")
-print('| Total Map Dokumen', f"Rp. {hasil_pendapatan_map}")
+print('| Total Fotokopi Hitam Putih        ', f"Rp. {hasil_pendapatan_fotokopi}", f"  x {jumlah_fotokopi_hitam_putih}")
+print('| Total Pencetakan Dokumen Berwarna ', f"Rp. {hasil_pendapatan_dokumen}",  f" x {jumlah_pencetakan_dokumen_berwarna}")
+print('| Total Penjlidan Dokumen           ', f"Rp. {hasil_pendapatan_jilid}",    f" x {jumlah_penjilidan}")
+print('| Total Map Dokumen                 ', f"Rp. {hasil_pendapatan_map}",      f"  x {jumlah_map_dokumen}")
 
 print('+--------------------------------------------------------')
 # Tampilan Diskon 10%
