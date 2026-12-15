@@ -6,7 +6,6 @@ print('\n+--------------------+-------------+--------------------+')
 print(f"| {now.strftime('%d-%m-%Y')}         |FOTOC0PY ZANS|           {now.strftime('%H:%M:%S')} |")
 print('+--------------------+-------------+--------------------+')
 print('| DAFTAR     :')
-print('hello world')
 # Harga Fotocopy
 fotokopi_hitam_putih            = 200
 pencetakan_dokumen_berwarna     = 2000
