@@ -1,3 +1,4 @@
+# Format Waktu (Tanggal, bulan, tahun) | (Jam, Menit, Detik)
 import datetime
 import random
 now = datetime.datetime.now()
